@@ -1,1 +1,73 @@
-# Bot-Terms
+Drill NPC – Terms of Service
+
+Effective Date: December 24, 2026
+Bot Name: Drill NPC
+Developer: Fuddy
+Discord Username: fuddyrbx
+
+1. Acceptance of Terms
+
+By inviting, accessing, or using Drill NPC, you agree to these Terms of Service. If you do not agree, you must stop using the bot.
+
+2. Bot Usage
+
+Drill NPC is a Discord bot designed to provide server utilities, automation, and other available features.
+
+Users agree not to:
+- Abuse, exploit, or misuse the bot's features.
+- Attempt to crash, disrupt, or damage the bot.
+- Use the bot for illegal activities.
+- Exploit bugs or vulnerabilities.
+- Interfere with the bot's operation or services.
+
+3. Availability
+
+Drill NPC is provided on an as-is and as-available basis. The developer does not guarantee uninterrupted service.
+
+The bot may occasionally experience:
+- Maintenance or downtime.
+- Unexpected errors.
+- Feature changes or removals.
+- Temporary service interruptions.
+
+4. Data Collection and Storage
+
+Drill NPC may store necessary information to provide its features, such as Discord user IDs, server IDs, configuration settings, and command-related data.
+
+Information is used only for bot functionality, maintenance, and improvement.
+
+5. Permissions
+
+By inviting Drill NPC, server administrators agree to grant the permissions necessary for its intended functionality.
+
+The developer is not responsible for server configuration issues or permissions incorrectly assigned by server administrators.
+
+6. Restrictions
+
+You may not:
+- Reverse engineer or exploit the bot.
+- Attempt unauthorized access to its systems.
+- Use the bot to harass or harm other users.
+- Abuse commands or spam requests.
+- Distribute malicious modifications claiming to be official versions of Drill NPC.
+
+7. Termination
+
+The developer reserves the right to restrict or terminate access to Drill NPC for users or servers that violate these Terms.
+
+8. Changes to These Terms
+
+These Terms of Service may be updated at any time. Continued use of Drill NPC after updates means you accept the revised Terms.
+
+9. Disclaimer
+
+Drill NPC is an independently developed Discord bot and is not affiliated with, endorsed by, or officially connected to Discord Inc.
+
+10. Contact Information
+
+For questions, concerns, or support regarding Drill NPC, contact:
+
+Developer: Fuddy
+Discord Username: fuddyrbx
+
+By using Drill NPC, you acknowledge that you have read and agreed to these Terms of Service.
